@@ -1,2 +1,4 @@
 #
 secrets.h
+.env
+registry.json

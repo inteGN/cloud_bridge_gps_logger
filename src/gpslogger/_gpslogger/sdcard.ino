@@ -3,7 +3,7 @@
 //  DATE    :2026/10/23
 //  DESCRIPTION :sd task
 //  BOARD TYPE  :XIAO ESP32S
-//  AUTHER      :inteGN
+//  AUTHOR      :inteGN
 //************************************************
 
 

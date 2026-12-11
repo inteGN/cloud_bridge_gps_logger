@@ -3,7 +3,7 @@
 //  DATE    :2026/10/23
 //  DESCRIPTION :gps data logger
 //  BOARD TYPE  :XIAO ESP32S3
-//  AUTHER      :inteGN
+//  AUTHOR      :inteGN
 //************************************************
 
 /*

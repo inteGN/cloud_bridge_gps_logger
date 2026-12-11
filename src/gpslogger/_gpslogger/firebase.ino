@@ -3,7 +3,7 @@
 //  DATE    :2026/10/23
 //  DESCRIPTION :wifi and firebase task
 //  BOARD TYPE  :XIAO ESP32S3
-//  AUTHER      :inteGN
+//  AUTHOR      :inteGN
 //************************************************
 
 
@@ -251,16 +251,16 @@ void task_rtdb_send(void *pvParameters) {
 
 /*
           *** Following code is comment-outed because dirty implemented and seems not effective. ***
-          if (current_errno != 11 && current_errno != 118 && current_errno != 119) {
-            DBG_FB_PRINTF("[NET_FIX] Dead socket detected (%d). Forcing ssl_client.stop()\n", current_errno);
+          if (currentErrno != 11 && currentErrno != 118 && currentErrno != 119) {
+            DBG_FB_PRINTF("[NET_FIX] Dead socket detected (%d). Forcing ssl_client.stop()\n", currentErrno);
             ssl_client.stop();      //github.com/mobizt/FirebaseClient/issues/333
           }
 */
 /*
 //        *** Following code is comment-outed because its effect is not evaluated. ***
-          if (current_errno != 11 && current_errno != 118 && current_errno != 119) {
+          if (currentErrno != 11 && currentErrno != 118 && currentErrno != 119) {
             if (millis() > ((lastConnTime + 3600000) & 0xFFFFFFFF)) {
-              DBG_FB_PRINTF("[NET_FIX] Dead socket detected (%d). Forcing Wifi.recconect()\n", current_errno);
+              DBG_FB_PRINTF("[NET_FIX] Dead socket detected (%d). Forcing Wifi.recconect()\n", currentErrno);
               WiFi.disconnect(false);
               vTaskDelay(pdMS_TO_TICKS(300));
               app.loop();

@@ -3,7 +3,7 @@
 //  DATE    :2026/10/23
 //  DESCRIPTION :note to use this project
 //  BOARD TYPE  :
-//  AUTHER      :inteGN
+//  AUTHOR      :inteGN
 //************************************************
 
 
@@ -55,7 +55,7 @@
  *    }
  *
  *
- * 4. Firebase-ESP32 library Error Code Ranges and Meanings:
+ * 4. FirebaseClient library Error Code Ranges and Meanings:
  *
  *   [Positive Values: 100 to 599] HTTP status codes returned from the Firebase server.
  *      - 400: Bad Request (Authentication failure, such as an incorrect password or malformed email format).

@@ -3,7 +3,7 @@
 //  DATE    :2026/10/23
 //  DESCRIPTION :gps condition setup
 //  BOARD TYPE  :XIAO ESP32S3
-//  AUTHER      :inteGN
+//  AUTHOR      :inteGN
 //************************************************
 
 

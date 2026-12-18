@@ -6,12 +6,16 @@ UART入力付きGNSSデータロガー / GNSS data logger with UART input
 使用したボード： XIAO ESP32S3 / Applied board: XIAO ESP32S3  
 Blog:  https://inte-gonext.hatenablog.com/entry/2026/10/23/104821  
 
+- `atmobase` :  
+気温・湿度ログ用サブセット / Temperature and humidity logging subset  
+使用したボード： M5StampC3U / Applied board: M5StampC3U  
+使用したセンサー： SENSIRION SHT31 / Applied sensor: SENSIRION SHT31  
+
 - `raw_downloader` :  
 GNSSデータロガー専用Firebaseダウンローダー / Dedicated Firebase downloader for the GNSS data logger  
 確認した環境： Windows 11, Python 3.14.7 / Tested environment: Windows 11, Python 3.14.7  
 
 ---
-
 ## 参考 / references
 
 回路図、パターン図 / schematic and PCB layout  
